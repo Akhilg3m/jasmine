@@ -1,0 +1,16 @@
+<div class="learning-container">
+  <h1>{{ title }}</h1>
+
+  <p class="count">Count: {{ count }}</p>
+  <p class="status">Status: {{ isActive ? 'Active' : 'Inactive' }}</p>
+
+  <button class="increment-btn" (click)="increment()">Increment</button>
+  <button class="toggle-btn" (click)="toggle()">Toggle</button>
+
+  <input #itemInput type="text" placeholder="Enter item">
+  <button class="add-btn" (click)="addItem(itemInput.value)">Add Item</button>
+
+  <ul class="item-list">
+    <li *ngFor="let item of items" class="item">{{ item }}</li>
+  </ul>
+</div>

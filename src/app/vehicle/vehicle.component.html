@@ -1,0 +1,13 @@
+<div class="vehicle-container">
+  <h2>Vehicles</h2>
+
+  <button (click)="onButtonClick()">Load Vehicles</button>
+
+  <div *ngIf="loading">Loading...</div>
+
+  <ul *ngIf="vehicles.length > 0">
+    <li *ngFor="let vehicle of vehicles">
+      {{ vehicle.name || vehicle.id }}
+    </li>
+  </ul>
+</div>
